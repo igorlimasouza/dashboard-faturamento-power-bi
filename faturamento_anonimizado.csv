@@ -1,0 +1,21 @@
+﻿Data;Mes;Plano;Tipo;Valor
+01/01/2026;Janeiro;Plano A;Faturado;77600.0
+01/01/2026;Janeiro;Plano B;Faturado;188222.84
+01/01/2026;Janeiro;Plano C;Faturado;74880.0
+01/01/2026;Janeiro;Plano D;Faturado;2121.6
+01/01/2026;Janeiro;Particular;Faturado;237.5
+01/02/2026;Fevereiro;Plano A;Faturado;88640.0
+01/02/2026;Fevereiro;Plano B;Faturado;171617.28
+01/02/2026;Fevereiro;Plano C;Faturado;64560.0
+01/02/2026;Fevereiro;Plano D;Faturado;1060.8
+01/03/2026;Março;Plano A;Faturado;149481.4
+01/03/2026;Março;Plano B;Faturado;184425.31
+01/03/2026;Março;Plano C;Faturado;72534.51
+01/03/2026;Março;Plano D;Faturado;1591.2
+01/04/2026;Abril;Plano A;Faturado;43840.0
+01/04/2026;Abril;Plano B;Faturado;45988.08
+01/04/2026;Abril;Plano C;Faturado;69439.36
+01/04/2026;Abril;Plano D;Faturado;265.2
+01/04/2026;Abril;Plano A;Não Faturado;87641.52
+01/04/2026;Abril;Plano B;Não Faturado;114606.96
+01/04/2026;Abril;Plano C;Não Faturado;2593.24
